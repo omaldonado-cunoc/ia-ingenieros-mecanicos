@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IA para Ingeniería Mecánica</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-brand">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="url(#ng)" stroke-width="2"/><path d="M9 14h10M14 9v10" stroke="url(#ng)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="ng" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs></svg>
+      <span>MechAI</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#ventajas">Ventajas</a></li>
+      <li><a href="#stats">Impacto</a></li>
+      <li><a href="#areas">Áreas</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <canvas id="grid-canvas"></canvas>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        Ingeniería del Futuro
+      </div>
+      <h1 class="hero-title">
+        Ingenieros Mecánicos<br/>
+        <span class="gradient-text">Potenciados por IA</span>
+      </h1>
+      <p class="hero-sub">Descubre cómo la inteligencia artificial transforma cada etapa del diseño, análisis y producción mecánica.</p>
+      <div class="hero-cta">
+        <a href="#ventajas" class="btn-primary">Explorar ventajas</a>
+        <a href="#stats" class="btn-ghost">Ver impacto</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="gear-system">
+        <svg class="gear gear-large" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+          <g class="rotate-slow">
+            <path d="M60 10 L65 25 L75 20 L75 35 L90 30 L85 45 L100 50 L85 55 L90 70 L75 65 L75 80 L65 75 L60 90 L55 75 L45 80 L45 65 L30 70 L35 55 L20 50 L35 45 L30 30 L45 35 L45 20 L55 25 Z" fill="none" stroke="url(#gs1)" stroke-width="2"/>
+            <circle cx="60" cy="50" r="15" fill="none" stroke="url(#gs1)" stroke-width="2"/>
+            <circle cx="60" cy="50" r="5" fill="url(#gs1)"/>
+          </g>
+          <defs>
+            <linearGradient id="gs1" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <svg class="gear gear-small" viewBox="0 0 70 70" xmlns="http://www.w3.org/2000/svg">
+          <g class="rotate-fast">
+            <path d="M35 5 L39 15 L47 10 L47 20 L57 16 L53 26 L63 31 L53 36 L57 46 L47 42 L47 52 L39 47 L35 57 L31 47 L23 52 L23 42 L13 46 L17 36 L7 31 L17 26 L13 16 L23 20 L23 10 L31 15 Z" fill="none" stroke="url(#gs2)" stroke-width="1.5"/>
+            <circle cx="35" cy="31" r="9" fill="none" stroke="url(#gs2)" stroke-width="1.5"/>
+            <circle cx="35" cy="31" r="3" fill="url(#gs2)"/>
+          </g>
+          <defs>
+            <linearGradient id="gs2" x1="0" y1="0" x2="70" y2="70" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#818cf8"/><stop offset="1" stop-color="#f472b6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="ai-node">
+          <svg width="48" height="48" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="url(#ain)"/><text x="24" y="29" text-anchor="middle" font-size="16" fill="white">🧠</text><defs><radialGradient id="ain"><stop stop-color="#38bdf8" offset="0%"/><stop stop-color="#818cf8" offset="100%"/></radialGradient></defs></svg>
+          <div class="ai-node-ring"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-section" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card" data-count="40" data-suffix="%">
+          <div class="stat-icon">⚡</div>
+          <div class="stat-number"><span class="counter">0</span>%</div>
+          <div class="stat-label">Reducción en tiempo de diseño</div>
+        </div>
+        <div class="stat-card" data-count="35" data-suffix="%">
+          <div class="stat-icon">💰</div>
+          <div class="stat-number"><span class="counter">0</span>%</div>
+          <div class="stat-label">Ahorro en costos de prototipado</div>
+        </div>
+        <div class="stat-card" data-count="3" data-suffix="x">
+          <div class="stat-icon">🚀</div>
+          <div class="stat-number"><span class="counter">0</span>x</div>
+          <div class="stat-label">Mayor productividad en simulaciones</div>
+        </div>
+        <div class="stat-card" data-count="60" data-suffix="%">
+          <div class="stat-icon">🎯</div>
+          <div class="stat-number"><span class="counter">0</span>%</div>
+          <div class="stat-label">Más precisión en mantenimiento predictivo</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VENTAJAS PRINCIPALES -->
+  <section class="ventajas-section" id="ventajas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Ventajas Clave</span>
+        <h2>Lo que la IA hace <span class="gradient-text">por ti</span></h2>
+      </div>
+      <div class="ventajas-grid">
+
+        <div class="ventaja-card featured">
+          <div class="card-glow"></div>
+          <div class="card-icon-wrap">
+            <svg width="40" height="40" viewBox="0 0 40 40"><rect x="4" y="4" width="32" height="32" rx="6" fill="url(#vi1)"/><path d="M12 28 L20 12 L28 28" stroke="white" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M15 22 h10" stroke="white" stroke-width="2" opacity="0.7"/><defs><linearGradient id="vi1" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#6366f1"/></linearGradient></defs></svg>
+          </div>
+          <h3>Diseño Generativo</h3>
+          <p>La IA genera cientos de soluciones de diseño óptimas en minutos, basadas en restricciones de peso, resistencia y material.</p>
+          <div class="card-tags">
+            <span>Topología</span><span>Optimización</span><span>CAD</span>
+          </div>
+        </div>
+
+        <div class="ventaja-card">
+          <div class="card-icon-wrap">
+            <svg width="40" height="40" viewBox="0 0 40 40"><rect x="4" y="4" width="32" height="32" rx="6" fill="url(#vi2)"/><circle cx="20" cy="20" r="8" stroke="white" stroke-width="2" fill="none"/><circle cx="20" cy="20" r="3" fill="white"/><path d="M20 8 v4 M20 28 v4 M8 20 h4 M28 20 h4" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.6"/><defs><linearGradient id="vi2" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs></svg>
+          </div>
+          <h3>Simulación Predictiva</h3>
+          <p>FEA y CFD acelerados por IA reducen los tiempos de simulación de horas a segundos con igual precisión.</p>
+          <div class="card-tags">
+            <span>FEA</span><span>CFD</span><span>ML</span>
+          </div>
+        </div>
+
+        <div class="ventaja-card">
+          <div class="card-icon-wrap">
+            <svg width="40" height="40" viewBox="0 0 40 40"><rect x="4" y="4" width="32" height="32" rx="6" fill="url(#vi3)"/><path d="M10 30 Q15 18 20 22 Q25 26 30 10" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="20" cy="22" r="3" fill="white"/><defs><linearGradient id="vi3" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#10b981"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs></svg>
+          </div>
+          <h3>Mantenimiento Predictivo</h3>
+          <p>Sensores + algoritmos de ML anticipan fallas en maquinaria antes de que ocurran, evitando paros costosos.</p>
+          <div class="card-tags">
+            <span>IoT</span><span>Sensores</span><span>Alertas</span>
+          </div>
+        </div>
+
+        <div class="ventaja-card">
+          <div class="card-icon-wrap">
+            <svg width="40" height="40" viewBox="0 0 40 40"><rect x="4" y="4" width="32" height="32" rx="6" fill="url(#vi4)"/><rect x="11" y="14" width="6" height="12" rx="1" fill="white" opacity="0.9"/><rect x="20" y="10" width="6" height="16" rx="1" fill="white" opacity="0.7"/><rect x="29" y="17" width="0" height="0" rx="1" fill="none"/><path d="M13 26 L18 20 L23 23 L30 13" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.5"/><defs><linearGradient id="vi4" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient></defs></svg>
+          </div>
+          <h3>Análisis de Datos Masivos</h3>
+          <p>Procesa terabytes de datos de producción para encontrar patrones, cuellos de botella y oportunidades de mejora.</p>
+          <div class="card-tags">
+            <span>Big Data</span><span>Analytics</span>
+          </div>
+        </div>
+
+        <div class="ventaja-card">
+          <div class="card-icon-wrap">
+            <svg width="40" height="40" viewBox="0 0 40 40"><rect x="4" y="4" width="32" height="32" rx="6" fill="url(#vi5)"/><circle cx="20" cy="14" r="4" stroke="white" stroke-width="2" fill="none"/><circle cx="12" cy="28" r="3" stroke="white" stroke-width="1.5" fill="none"/><circle cx="28" cy="28" r="3" stroke="white" stroke-width="1.5" fill="none"/><path d="M20 18 L12 25 M20 18 L28 25" stroke="white" stroke-width="1.5" opacity="0.6"/><defs><linearGradient id="vi5" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#06b6d4"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs></svg>
+          </div>
+          <h3>Automatización CAD</h3>
+          <p>Asistentes de IA generan geometrías, actualizan planos y parametrizan modelos de forma automática.</p>
+          <div class="card-tags">
+            <span>SolidWorks</span><span>CATIA</span><span>API</span>
+          </div>
+        </div>
+
+        <div class="ventaja-card">
+          <div class="card-icon-wrap">
+            <svg width="40" height="40" viewBox="0 0 40 40"><rect x="4" y="4" width="32" height="32" rx="6" fill="url(#vi6)"/><path d="M12 20 a8 8 0 0 1 16 0" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M28 20 a8 8 0 0 1 -16 0" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.5"/><circle cx="20" cy="20" r="3" fill="white"/><defs><linearGradient id="vi6" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#f43f5e"/></linearGradient></defs></svg>
+          </div>
+          <h3>Selección de Materiales</h3>
+          <p>IA analiza propiedades, costos y disponibilidad para recomendar el material ideal para cada aplicación.</p>
+          <div class="card-tags">
+            <span>Propiedades</span><span>Costo</span><span>Eco</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- AREAS DE APLICACIÓN -->
+  <section class="areas-section" id="areas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Industrias</span>
+        <h2>Donde se <span class="gradient-text">aplica hoy</span></h2>
+      </div>
+      <div class="areas-grid">
+        <div class="area-item">
+          <div class="area-emoji">✈️</div>
+          <div class="area-name">Aeroespacial</div>
+        </div>
+        <div class="area-item">
+          <div class="area-emoji">🚗</div>
+          <div class="area-name">Automotriz</div>
+        </div>
+        <div class="area-item">
+          <div class="area-emoji">🏭</div>
+          <div class="area-name">Manufactura</div>
+        </div>
+        <div class="area-item">
+          <div class="area-emoji">⚙️</div>
+          <div class="area-name">Robótica</div>
+        </div>
+        <div class="area-item">
+          <div class="area-emoji">🛢️</div>
+          <div class="area-name">Oil & Gas</div>
+        </div>
+        <div class="area-item">
+          <div class="area-emoji">🏗️</div>
+          <div class="area-name">Construcción</div>
+        </div>
+        <div class="area-item">
+          <div class="area-emoji">💊</div>
+          <div class="area-name">Biomédica</div>
+        </div>
+        <div class="area-item">
+          <div class="area-emoji">🌊</div>
+          <div class="area-name">Naval</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLUJO DE TRABAJO -->
+  <section class="workflow-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Proceso</span>
+        <h2>De la idea al <span class="gradient-text">producto</span></h2>
+      </div>
+      <div class="workflow">
+        <div class="workflow-step">
+          <div class="step-number">01</div>
+          <div class="step-icon">📐</div>
+          <div class="step-name">Diseño</div>
+          <div class="step-desc">IA asiste en CAD y optimización topológica</div>
+        </div>
+        <div class="workflow-arrow">→</div>
+        <div class="workflow-step">
+          <div class="step-number">02</div>
+          <div class="step-icon">🔬</div>
+          <div class="step-name">Simulación</div>
+          <div class="step-desc">FEA / CFD ultra-rápido con redes neuronales</div>
+        </div>
+        <div class="workflow-arrow">→</div>
+        <div class="workflow-step">
+          <div class="step-number">03</div>
+          <div class="step-icon">🏭</div>
+          <div class="step-name">Producción</div>
+          <div class="step-desc">Control de calidad y manufactura inteligente</div>
+        </div>
+        <div class="workflow-arrow">→</div>
+        <div class="workflow-step">
+          <div class="step-number">04</div>
+          <div class="step-icon">📊</div>
+          <div class="step-name">Monitoreo</div>
+          <div class="step-desc">Mantenimiento predictivo en tiempo real</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="url(#fg)" stroke-width="2"/><path d="M9 14h10M14 9v10" stroke="url(#fg)" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="fg" x1="0" y1="0" x2="28" y2="28"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs></svg>
+          <span>MechAI</span>
+        </div>
+        <p>La IA no reemplaza al ingeniero — lo <strong>superpotencia</strong>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
