@@ -20,6 +20,7 @@
       <li><a href="#ventajas">Ventajas</a></li>
       <li><a href="#stats">Impacto</a></li>
       <li><a href="#areas">Áreas</a></li>
+      <li><a href="#mant-predictivo">Mantenimiento IA</a></li>
     </ul>
   </nav>
 
@@ -272,6 +273,310 @@
           <div class="step-desc">Mantenimiento predictivo en tiempo real</div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- MANTENIMIENTO PREDICTIVO CON IA -->
+  <section class="mant-section" id="mant-predictivo">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-tag">Deep Dive</span>
+        <h2>Mantenimiento Predictivo <span class="gradient-text">con IA</span></h2>
+        <p class="section-subtitle">Cómo los algoritmos anticipan fallas antes de que ocurran</p>
+      </div>
+
+      <!-- PIPELINE VISUAL -->
+      <div class="pipeline">
+        <div class="pipeline-step">
+          <div class="pipeline-icon">
+            <svg width="36" height="36" viewBox="0 0 36 36"><rect x="2" y="2" width="32" height="32" rx="8" fill="url(#pi1)"/><circle cx="13" cy="14" r="3" fill="white" opacity="0.9"/><circle cx="23" cy="14" r="3" fill="white" opacity="0.9"/><path d="M10 23 Q18 28 26 23" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/><defs><linearGradient id="pi1" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#06b6d4"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs></svg>
+          </div>
+          <div class="pipeline-label">Sensores IoT</div>
+          <div class="pipeline-desc">Vibración, temperatura, presión, corriente eléctrica en tiempo real</div>
+        </div>
+        <div class="pipeline-connector"><span></span></div>
+        <div class="pipeline-step">
+          <div class="pipeline-icon">
+            <svg width="36" height="36" viewBox="0 0 36 36"><rect x="2" y="2" width="32" height="32" rx="8" fill="url(#pi2)"/><path d="M9 18 L15 12 L21 20 L27 14" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="pi2" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs></svg>
+          </div>
+          <div class="pipeline-label">Preprocesamiento</div>
+          <div class="pipeline-desc">Limpieza, normalización y extracción de características (FFT, RMS)</div>
+        </div>
+        <div class="pipeline-connector"><span></span></div>
+        <div class="pipeline-step pipeline-step-highlight">
+          <div class="pipeline-icon">
+            <svg width="36" height="36" viewBox="0 0 36 36"><rect x="2" y="2" width="32" height="32" rx="8" fill="url(#pi3)"/><circle cx="18" cy="18" r="6" stroke="white" stroke-width="2" fill="none"/><circle cx="18" cy="10" r="2" fill="white" opacity="0.8"/><circle cx="18" cy="26" r="2" fill="white" opacity="0.8"/><circle cx="10" cy="18" r="2" fill="white" opacity="0.8"/><circle cx="26" cy="18" r="2" fill="white" opacity="0.8"/><path d="M18 12 v4 M18 20 v4 M12 18 h4 M20 18 h4" stroke="white" stroke-width="1.5" opacity="0.5"/><defs><linearGradient id="pi3" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs></svg>
+          </div>
+          <div class="pipeline-label">Modelo de IA</div>
+          <div class="pipeline-desc">LSTM · CNN · XGBoost · Autoencoder analizan los datos</div>
+        </div>
+        <div class="pipeline-connector"><span></span></div>
+        <div class="pipeline-step">
+          <div class="pipeline-icon">
+            <svg width="36" height="36" viewBox="0 0 36 36"><rect x="2" y="2" width="32" height="32" rx="8" fill="url(#pi4)"/><path d="M18 8 L18 20" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="18" cy="25" r="2.5" fill="white"/><defs><linearGradient id="pi4" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient></defs></svg>
+          </div>
+          <div class="pipeline-label">Predicción</div>
+          <div class="pipeline-desc">Probabilidad de falla, tipo de anomalía y tiempo estimado restante</div>
+        </div>
+        <div class="pipeline-connector"><span></span></div>
+        <div class="pipeline-step">
+          <div class="pipeline-icon">
+            <svg width="36" height="36" viewBox="0 0 36 36"><rect x="2" y="2" width="32" height="32" rx="8" fill="url(#pi5)"/><path d="M12 18 L16 22 L24 14" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="pi5" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#10b981"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs></svg>
+          </div>
+          <div class="pipeline-label">Acción Preventiva</div>
+          <div class="pipeline-desc">Alerta al técnico, orden de trabajo automática, paro controlado</div>
+        </div>
+      </div>
+
+      <!-- TIPOS DE DATOS QUE ANALIZA -->
+      <div class="mant-data-row">
+        <div class="mant-data-label">Señales que monitorea:</div>
+        <div class="mant-tags">
+          <span class="mant-tag">📳 Vibración</span>
+          <span class="mant-tag">🌡️ Temperatura</span>
+          <span class="mant-tag">🔊 Ultrasonido</span>
+          <span class="mant-tag">⚡ Corriente</span>
+          <span class="mant-tag">🛢️ Presión de aceite</span>
+          <span class="mant-tag">💧 Humedad</span>
+          <span class="mant-tag">🔩 Torque</span>
+        </div>
+      </div>
+
+      <!-- MODELOS DE IA -->
+      <div class="section-header" style="margin-top: 80px;">
+        <span class="section-tag">Algoritmos</span>
+        <h2>Modelos de IA <span class="gradient-text">más óptimos</span></h2>
+        <p class="section-subtitle">Cada modelo tiene un caso de uso ideal según el tipo de dato y la tarea</p>
+      </div>
+
+      <div class="modelos-grid">
+
+        <div class="modelo-card modelo-top">
+          <div class="modelo-badge">Más usado</div>
+          <div class="modelo-header">
+            <div class="modelo-icon" style="background: linear-gradient(135deg,#38bdf8,#818cf8)">
+              <svg width="28" height="28" viewBox="0 0 28 28"><rect x="2" y="8" width="4" height="12" rx="2" fill="white" opacity="0.9"/><rect x="8" y="4" width="4" height="20" rx="2" fill="white"/><rect x="14" y="10" width="4" height="14" rx="2" fill="white" opacity="0.8"/><rect x="20" y="6" width="4" height="18" rx="2" fill="white" opacity="0.7"/><path d="M4 14 L10 10 L16 15 L22 11" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.5"/></svg>
+            </div>
+            <div>
+              <div class="modelo-name">LSTM</div>
+              <div class="modelo-full">Long Short-Term Memory</div>
+            </div>
+          </div>
+          <p class="modelo-desc">Red neuronal recurrente diseñada para secuencias temporales. Aprende patrones a lo largo del tiempo y recuerda estados anteriores, lo que la hace ideal para señales de sensores continuas.</p>
+          <div class="modelo-uso">
+            <div class="modelo-uso-title">Ideal para:</div>
+            <ul>
+              <li>Predicción de degradación de rodamientos</li>
+              <li>Análisis de vibraciones en turbinas</li>
+              <li>Estimación de vida útil restante (RUL)</li>
+            </ul>
+          </div>
+          <div class="modelo-metrics">
+            <div class="metric-item"><span class="metric-val">95%+</span><span class="metric-name">Precisión en RUL</span></div>
+            <div class="metric-item"><span class="metric-val">Alta</span><span class="metric-name">Complejidad</span></div>
+          </div>
+        </div>
+
+        <div class="modelo-card modelo-top">
+          <div class="modelo-header">
+            <div class="modelo-icon" style="background: linear-gradient(135deg,#8b5cf6,#ec4899)">
+              <svg width="28" height="28" viewBox="0 0 28 28"><rect x="3" y="3" width="10" height="10" rx="2" fill="white" opacity="0.9"/><rect x="15" y="3" width="10" height="10" rx="2" fill="white" opacity="0.7"/><rect x="3" y="15" width="10" height="10" rx="2" fill="white" opacity="0.7"/><rect x="15" y="15" width="10" height="10" rx="2" fill="white" opacity="0.5"/><path d="M13 8 L15 8 M8 13 L8 15 M20 13 L20 15 M13 20 L15 20" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <div class="modelo-name">CNN 1D</div>
+              <div class="modelo-full">Red Neuronal Convolucional 1D</div>
+            </div>
+          </div>
+          <p class="modelo-desc">Extrae características locales de señales de vibración mediante filtros convolucionales. Detecta patrones de falla característicos en el dominio de la frecuencia con alta velocidad.</p>
+          <div class="modelo-uso">
+            <div class="modelo-uso-title">Ideal para:</div>
+            <ul>
+              <li>Clasificación de fallas en motores eléctricos</li>
+              <li>Análisis de señales de acelerómetros</li>
+              <li>Detección de desbalance y desalineamiento</li>
+            </ul>
+          </div>
+          <div class="modelo-metrics">
+            <div class="metric-item"><span class="metric-val">92%+</span><span class="metric-name">Exactitud clasificación</span></div>
+            <div class="metric-item"><span class="metric-val">Media</span><span class="metric-name">Complejidad</span></div>
+          </div>
+        </div>
+
+        <div class="modelo-card">
+          <div class="modelo-header">
+            <div class="modelo-icon" style="background: linear-gradient(135deg,#f59e0b,#ef4444)">
+              <svg width="28" height="28" viewBox="0 0 28 28"><circle cx="9" cy="9" r="4" fill="white" opacity="0.9"/><circle cx="19" cy="9" r="4" fill="white" opacity="0.7"/><circle cx="9" cy="19" r="4" fill="white" opacity="0.7"/><circle cx="19" cy="19" r="4" fill="white" opacity="0.5"/><path d="M13 9 L15 9 M9 13 L9 15 M19 13 L19 15 M13 19 L15 19" stroke="white" stroke-width="1.5"/></svg>
+            </div>
+            <div>
+              <div class="modelo-name">XGBoost</div>
+              <div class="modelo-full">Extreme Gradient Boosting</div>
+            </div>
+          </div>
+          <p class="modelo-desc">Ensemble de árboles de decisión altamente optimizado. Funciona muy bien con datos tabulares de sensores y características de ingeniería. Rápido de entrenar e interpretar.</p>
+          <div class="modelo-uso">
+            <div class="modelo-uso-title">Ideal para:</div>
+            <ul>
+              <li>Clasificación multi-falla con datos etiquetados</li>
+              <li>Diagnóstico con histórico de mantenimientos</li>
+              <li>Modelos en producción con recursos limitados</li>
+            </ul>
+          </div>
+          <div class="modelo-metrics">
+            <div class="metric-item"><span class="metric-val">90%+</span><span class="metric-name">Precisión</span></div>
+            <div class="metric-item"><span class="metric-val">Baja</span><span class="metric-name">Complejidad</span></div>
+          </div>
+        </div>
+
+        <div class="modelo-card">
+          <div class="modelo-header">
+            <div class="modelo-icon" style="background: linear-gradient(135deg,#10b981,#0ea5e9)">
+              <svg width="28" height="28" viewBox="0 0 28 28"><path d="M5 14 L10 8 L14 12 L18 6 L23 14 L18 20 L14 16 L10 20 Z" stroke="white" stroke-width="1.5" fill="none" stroke-linejoin="round"/><circle cx="14" cy="14" r="3" fill="white" opacity="0.8"/></svg>
+            </div>
+            <div>
+              <div class="modelo-name">Autoencoder</div>
+              <div class="modelo-full">Red de Codificación-Decodificación</div>
+            </div>
+          </div>
+          <p class="modelo-desc">Aprende la representación "normal" de la máquina sin datos de falla etiquetados. Cuando el error de reconstrucción supera un umbral, detecta anomalías automáticamente.</p>
+          <div class="modelo-uso">
+            <div class="modelo-uso-title">Ideal para:</div>
+            <ul>
+              <li>Detección de anomalías sin datos etiquetados</li>
+              <li>Maquinaria nueva sin historial de fallas</li>
+              <li>Monitoreo continuo de múltiples sensores</li>
+            </ul>
+          </div>
+          <div class="modelo-metrics">
+            <div class="metric-item"><span class="metric-val">Sin etiquetas</span><span class="metric-name">Requiere</span></div>
+            <div class="metric-item"><span class="metric-val">Media</span><span class="metric-name">Complejidad</span></div>
+          </div>
+        </div>
+
+        <div class="modelo-card">
+          <div class="modelo-header">
+            <div class="modelo-icon" style="background: linear-gradient(135deg,#06b6d4,#3b82f6)">
+              <svg width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="7" r="3.5" fill="white" opacity="0.9"/><circle cx="7" cy="21" r="3.5" fill="white" opacity="0.7"/><circle cx="21" cy="21" r="3.5" fill="white" opacity="0.7"/><path d="M14 10.5 L7 17.5 M14 10.5 L21 17.5 M7 21 L21 21" stroke="white" stroke-width="1.5" opacity="0.5"/></svg>
+            </div>
+            <div>
+              <div class="modelo-name">Random Forest</div>
+              <div class="modelo-full">Bosque Aleatorio</div>
+            </div>
+          </div>
+          <p class="modelo-desc">Combina múltiples árboles de decisión para mayor robustez. Excelente interpretabilidad — permite saber qué variable (sensor) más contribuyó al diagnóstico de la falla.</p>
+          <div class="modelo-uso">
+            <div class="modelo-uso-title">Ideal para:</div>
+            <ul>
+              <li>Diagnóstico explicable para equipos técnicos</li>
+              <li>Selección de sensores más relevantes</li>
+              <li>Clasificación de severidad de fallas</li>
+            </ul>
+          </div>
+          <div class="modelo-metrics">
+            <div class="metric-item"><span class="metric-val">Alta</span><span class="metric-name">Interpretabilidad</span></div>
+            <div class="metric-item"><span class="metric-val">Baja</span><span class="metric-name">Complejidad</span></div>
+          </div>
+        </div>
+
+        <div class="modelo-card">
+          <div class="modelo-header">
+            <div class="modelo-icon" style="background: linear-gradient(135deg,#a855f7,#f43f5e)">
+              <svg width="28" height="28" viewBox="0 0 28 28"><rect x="4" y="6" width="20" height="4" rx="2" fill="white" opacity="0.9"/><rect x="4" y="12" width="20" height="4" rx="2" fill="white" opacity="0.6"/><rect x="4" y="18" width="20" height="4" rx="2" fill="white" opacity="0.4"/><path d="M8 8 L12 8 M16 8 L20 8 M8 14 L14 14 M18 14 L20 14" stroke="#a855f7" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <div class="modelo-name">Transformer</div>
+              <div class="modelo-full">Mecanismo de Atención Multi-cabeza</div>
+            </div>
+          </div>
+          <p class="modelo-desc">Arquitectura de última generación que captura dependencias a largo plazo en señales de múltiples sensores simultáneamente. Supera a LSTM en secuencias muy largas.</p>
+          <div class="modelo-uso">
+            <div class="modelo-uso-title">Ideal para:</div>
+            <ul>
+              <li>Plantas industriales con decenas de sensores</li>
+              <li>Detección de fallas con patrones complejos</li>
+              <li>Gemelos digitales y simulación en tiempo real</li>
+            </ul>
+          </div>
+          <div class="modelo-metrics">
+            <div class="metric-item"><span class="metric-val">97%+</span><span class="metric-name">Precisión en benchmarks</span></div>
+            <div class="metric-item"><span class="metric-val">Muy alta</span><span class="metric-name">Complejidad</span></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- TABLA COMPARATIVA -->
+      <div class="tabla-wrap">
+        <div class="tabla-header">
+          <span class="section-tag">Comparativa</span>
+          <h3>¿Cuál modelo elegir?</h3>
+        </div>
+        <div class="tabla-scroll">
+          <table class="tabla-modelos">
+            <thead>
+              <tr>
+                <th>Modelo</th>
+                <th>Tipo de dato</th>
+                <th>Datos etiquetados</th>
+                <th>Velocidad</th>
+                <th>Interpretabilidad</th>
+                <th>Mejor caso de uso</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>LSTM</strong></td>
+                <td>Series temporales</td>
+                <td>Sí</td>
+                <td>Media</td>
+                <td>Baja</td>
+                <td>Estimación de vida útil restante</td>
+              </tr>
+              <tr>
+                <td><strong>CNN 1D</strong></td>
+                <td>Señales de vibración</td>
+                <td>Sí</td>
+                <td>Alta</td>
+                <td>Media</td>
+                <td>Clasificación de tipo de falla</td>
+              </tr>
+              <tr>
+                <td><strong>XGBoost</strong></td>
+                <td>Tabular / features</td>
+                <td>Sí</td>
+                <td>Muy alta</td>
+                <td>Alta</td>
+                <td>Producción con recursos limitados</td>
+              </tr>
+              <tr>
+                <td><strong>Autoencoder</strong></td>
+                <td>Multi-sensor</td>
+                <td>No</td>
+                <td>Media</td>
+                <td>Media</td>
+                <td>Detección de anomalías nuevas</td>
+              </tr>
+              <tr>
+                <td><strong>Random Forest</strong></td>
+                <td>Tabular / features</td>
+                <td>Sí</td>
+                <td>Alta</td>
+                <td>Muy alta</td>
+                <td>Diagnóstico explicable</td>
+              </tr>
+              <tr>
+                <td><strong>Transformer</strong></td>
+                <td>Multi-sensor temporal</td>
+                <td>Sí</td>
+                <td>Baja</td>
+                <td>Baja</td>
+                <td>Plantas industriales complejas</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
     </div>
   </section>
 
